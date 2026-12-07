@@ -4,18 +4,18 @@
     "name": "Mohamed Nabil (NabLabs)"
   },
   "metadata": {
-    "description": "Thinking-framework skills for Claude by NabLabs",
+    "description": "Claude skills by Nab Labs, organised by category",
     "version": "1.0.0"
   },
   "plugins": [
     {
-      "name": "thinking-frameworks",
-      "description": "Structured problem solving (issue trees, MECE, hypotheses) and Musk's 5-step algorithm (question, delete, simplify, accelerate, automate).",
+      "name": "problem-solving",
+      "description": "Problem-solving frameworks: McKinsey-style structured problem solving (issue trees, MECE, hypotheses) and Musk's 5-step algorithm (question, delete, simplify, accelerate, automate).",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/mckinsey-problem-solving",
-        "./skills/musk-five-step-algorithm"
+        "./problem-solving/mckinsey-problem-solving",
+        "./problem-solving/musk-five-step-algorithm"
       ]
     }
   ]

@@ -1,13 +1,23 @@
-# Problem-Solving Frameworks for Claude — by Nab Labs
+# Nab Labs Skills for Claude
 
-Problem solving is one of the biggest challenges knowledge workers face today. AI makes answers cheap, so the skill that matters now is framing the right problem and working through it with discipline.
+A growing library of Claude skills by [Nab Labs](https://nablabsagency.com), organised by category. Each skill makes Claude work through a task with a proven framework instead of jumping straight to answers. Install a whole category or pick single skills.
 
-This repo is a growing library of problem-solving frameworks I find worth using, each turned into a Claude skill so Claude works through a problem in a fixed sequence instead of jumping straight to answers. I'll keep adding frameworks over time. For now it has two:
+| Category | Skills |
+|---|---|
+| [Problem solving](#problem-solving) | 2 |
+
+More categories are coming.
+
+---
+
+## Problem solving
+
+Problem solving is one of the biggest challenges knowledge workers face today. AI makes answers cheap, so the skill that matters now is framing the right problem and working through it with discipline. This collection holds the problem-solving frameworks I find worth using, and I'll keep adding to it.
 
 | Skill | Use it when | What it does |
 |---|---|---|
-| [`mckinsey-problem-solving`](skills/mckinsey-problem-solving/SKILL.md) | You face a messy problem or decision and don't know what the right question is | SMART problem statement → issue tree (MECE) → prioritisation → hypotheses → analysis → synthesis → recommendation |
-| [`musk-five-step-algorithm`](skills/musk-five-step-algorithm/SKILL.md) | A process, plan or system feels bloated, slow or expensive, or you're about to automate it | Question every requirement → delete → simplify → accelerate → automate, **in that order** |
+| [`mckinsey-problem-solving`](problem-solving/mckinsey-problem-solving/SKILL.md) | You face a messy problem or decision and don't know what the right question is | SMART problem statement → issue tree (MECE) → prioritisation → hypotheses → analysis → synthesis → recommendation |
+| [`musk-five-step-algorithm`](problem-solving/musk-five-step-algorithm/SKILL.md) | A process, plan or system feels bloated, slow or expensive, or you're about to automate it | Question every requirement → delete → simplify → accelerate → automate, **in that order** |
 
 **Rule of thumb:** McKinsey to figure out *what problem to solve*. Musk to strip down *the thing you already have*.
 
@@ -20,16 +30,16 @@ This repo is a growing library of problem-solving frameworks I find worth using,
 2. In Claude go to **Settings → Capabilities → Skills** and upload the zip.
 3. Use it by name ("use the musk five-step algorithm on my onboarding process") or let Claude pick it up automatically.
 
-### Claude Code: plugin marketplace (both skills at once)
+### Claude Code: plugin marketplace (a whole category at once)
 ```
 /plugin marketplace add mohamednabil20m/nablabs-skills
-/plugin install thinking-frameworks@nablabs-skills
+/plugin install problem-solving@nablabs-skills
 ```
 
 ### Claude Code: manual
 ```bash
 git clone https://github.com/mohamednabil20m/nablabs-skills.git
-cp -r nablabs-skills/skills/* ~/.claude/skills/
+cp -r nablabs-skills/problem-solving/* ~/.claude/skills/   # or copy a single skill folder
 ```
 
 ---
@@ -57,7 +67,7 @@ This library is part of [Nab Labs](https://nablabsagency.com)' content. Nab Labs
 - 💼 LinkedIn: [Nab Labs](https://www.linkedin.com/company/107936837)
 - ✉️ Email: [nabil@nablabsagency.com](mailto:nabil@nablabsagency.com)
 
-Built by Mohamed Nabil, founder of Nab Labs. Suggestions for the next framework, issues and PRs are welcome.
+Built by Mohamed Nabil, founder of Nab Labs. Suggestions for the next skill, issues and PRs are welcome.
 
 ## License
 MIT
