@@ -1,4 +1,8 @@
+![Nab Labs: problem-solving frameworks for Claude](assets/social-preview.png)
+
 # Nab Labs Skills for Claude
+
+[العربية ↓](#بالعربية)
 
 A growing library of Claude skills by [Nab Labs](https://nablabsagency.com), organised by category. Each skill makes Claude work through a task with a proven framework instead of jumping straight to answers. Install a whole category or pick single skills.
 
@@ -21,12 +25,16 @@ Problem solving is one of the biggest challenges knowledge workers face today. A
 
 **Rule of thumb:** McKinsey to figure out *what problem to solve*. Musk to strip down *the thing you already have*.
 
+**See them in action:** worked examples on hypothetical cases, showing what each skill produces and what it changes compared with a plain answer.
+- [McKinsey example: "Should we restore our loyalty discount?"](examples/mckinsey-problem-solving.md)
+- [Musk example: "Automate our weekly sales report"](examples/musk-five-step-algorithm.md)
+
 ---
 
 ## Install
 
 ### Claude.ai / Claude desktop app
-1. Download the `.zip` for the skill you want from [Releases](../../releases) (or the `dist/` folder).
+1. Download the `.zip` for the skill you want from the [latest release](../../releases/latest).
 2. In Claude go to **Settings → Capabilities → Skills** and upload the zip.
 3. Use it by name ("use the musk five-step algorithm on my onboarding process") or let Claude pick it up automatically.
 
@@ -68,6 +76,31 @@ This library is part of [Nab Labs](https://nablabsagency.com)' content. Nab Labs
 - ✉️ Email: [nabil@nablabsagency.com](mailto:nabil@nablabsagency.com)
 
 Built by Mohamed Nabil, founder of Nab Labs. Suggestions for the next skill, issues and PRs are welcome.
+---
+
+<div dir="rtl">
+
+## بالعربية
+
+حلّ المشكلات من أكبر التحديات التي تواجه العاملين في مجال المعرفة اليوم. الذكاء الاصطناعي جعل الحصول على إجابة أمراً سهلاً، لكن المهارة الحقيقية الآن هي تحديد المشكلة الصحيحة والعمل عليها بمنهجية.
+
+هذه مكتبة متنامية من **مهارات Claude** (Claude Skills) من [Nab Labs](https://nablabsagency.com)، كل مهارة فيها تحوّل إطار عمل مُجرَّب إلى طريقة عمل ثابتة يتبعها Claude بدل القفز مباشرة إلى الإجابة. المجموعة الأولى: **أطر حلّ المشكلات**.
+
+| المهارة | متى تستخدمها |
+|---|---|
+| `mckinsey-problem-solving` | عندما تواجه مشكلة أو قراراً معقداً ولا تعرف ما هو السؤال الصحيح: سؤال SMART، شجرة المشكلة (MECE)، الأولويات، الفرضيات، ثم التوصية |
+| `musk-five-step-algorithm` | عندما تكون العملية أو الخطة بطيئة أو مكلفة، أو قبل أن تقرر أتمتتها: شكّك في كل متطلب، احذف، بسّط، سرّع، ثم أتمت، **بهذا الترتيب** |
+
+### طريقة التثبيت (Claude.ai أو تطبيق Claude)
+1. حمّل ملف ‎`.zip`‎ للمهارة من [آخر إصدار](../../releases/latest).
+2. في Claude اذهب إلى **Settings ← Capabilities ← Skills** وارفع الملف.
+3. اطلب استخدامها بالاسم، أو اترك Claude يستخدمها تلقائياً عندما تناسب طلبك. يمكنك كتابة طلبك بالعربية.
+
+### عن Nab Labs
+Nab Labs شركة تدريب واستشارات في الذكاء الاصطناعي مقرها بغداد. نساعد المؤسسات على تطوير مهارات فرقها في الذكاء الاصطناعي، وقياس جاهزيتها، وبناء سياسات ومبادرات داخلية، وتنفيذ أتمتة ووكلاء ذكاء اصطناعي مخصّصين.
+🌐 [nablabsagency.com](https://nablabsagency.com) · ✉️ [nabil@nablabsagency.com](mailto:nabil@nablabsagency.com)
+
+</div>
 
 ## License
 MIT
