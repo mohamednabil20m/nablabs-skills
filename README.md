@@ -23,6 +23,8 @@ Problem solving is one of the biggest challenges knowledge workers face today. A
 | [`mckinsey-problem-solving`](problem-solving/mckinsey-problem-solving/SKILL.md) | You face a messy problem or decision and don't know what the right question is | SMART problem statement → issue tree (MECE) → prioritisation → hypotheses → analysis → synthesis → recommendation |
 | [`musk-five-step-algorithm`](problem-solving/musk-five-step-algorithm/SKILL.md) | A process, plan or system feels bloated, slow or expensive, or you're about to automate it | Question every requirement → delete → simplify → accelerate → automate, **in that order** |
 
+**How you judge the output:** each skill has a *definition of done*: when each step is finished, what counts as enough evidence, and when to stop. Every run ends with a done check showing what's finished and what's still open, so you're not left trusting an answer just because it looks structured.
+
 **Rule of thumb:** McKinsey to figure out *what problem to solve*. Musk to strip down *the thing you already have*.
 
 **See them in action:** worked examples on hypothetical cases, showing what each skill produces and what it changes compared with a plain answer.

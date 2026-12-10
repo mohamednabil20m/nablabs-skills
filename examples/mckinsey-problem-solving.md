@@ -67,11 +67,15 @@ All three "do first" branches can be tested with data you already have, within 2
 
 ### 5. Hypotheses to test
 
-| Hypothesis | Evidence that would disprove it |
-|---|---|
-| The discount cut caused the drop | Non-discount users' repeat rate fell just as much |
-| A shift in customer mix caused the drop | Repeat rate fell equally across all acquisition channels |
-| Stock-outs/delivery caused the drop | Customers who never hit a stock-out or late delivery lapsed at the same rate |
+Size that matters, set before looking: a cause only counts if it explains at least 5 of the 11 points of drop.
+
+| Hypothesis | Evidence that would disprove it | Status |
+|---|---|---|
+| The discount cut caused the drop | Non-discount users' repeat rate fell just as much | Open (no data yet) |
+| A shift in customer mix caused the drop | Repeat rate fell equally across all acquisition channels | Open (no data yet) |
+| Stock-outs/delivery caused the drop | Customers who never hit a stock-out or late delivery lapsed at the same rate | Open (no data yet) |
+
+The timing of the discount cut is not evidence on its own, so the discount hypothesis stays Open like the others.
 
 ### 6. Synthesis
 **Not yet:** the analyses above haven't been run, so any conclusion now would be a guess. Run them first.
@@ -88,6 +92,15 @@ All three "do first" branches can be tested with data you already have, within 2
 1. Who owns the two analyses marked [OWNER NEEDED]?
 2. What contribution margin per repeat customer can finance accept at 15%?
 3. Do you have stock-out logs by date, or only current stock levels?
+
+### Done check
+- [ ] SMART question confirmed by you
+- [x] Tree MECE-checked (result stated: possible delivery/stock-out overlap, checked together)
+- [x] Every priority hypothesis has a status (all Open)
+- [x] Synthesis uses only Supported evidence ("not yet")
+- [x] Recommendation has owner, date, gate and kill switch
+
+**Not done yet:** your confirmation of the SMART question, two analysis owners, and the data to move the hypotheses from Open to Supported or Killed.
 
 ---
 

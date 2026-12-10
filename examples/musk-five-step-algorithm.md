@@ -64,6 +64,16 @@
 
 **Estimated effect (hypothetical numbers):** about 14 person-hours a week now (6 analyst + 8×1 meeting) → about 3 (1 analyst + 4×0.5 meeting), *before* any automation.
 
+### Done check
+- [x] Every part listed, owned (or marked "none") and classified
+- [x] Every Assumed item deleted or test-deleted with a signal
+- [x] Simplifications only on survivors
+- [x] Cycle time: current (up to 7 days) and target (24 hours) as numbers
+- [x] Automation limited to stable, repeated survivors
+- [x] Kill switch defined
+
+**Not done yet:** owners for the weekly cadence, the 14 charts and the email list are unconfirmed. The Head of Sales has to name them, or those items get deleted.
+
 ---
 
 ## What the skill changed

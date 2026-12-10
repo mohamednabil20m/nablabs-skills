@@ -164,6 +164,41 @@ Two tests: **Actionable** (action, owner, timeline, steps, buy-in and resources 
 
 ---
 
+## Definition of done
+
+The method's structure (MECE, issue trees, prioritisation) controls what the answer looks like. These rules control when it's finished and what counts as enough evidence, so the output can be judged rather than trusted because it looks rigorous.
+
+**What counts as evidence: each hypothesis gets exactly one status**
+- **Supported:** the analysis that could have disproved it was run, it did *not* disprove it, and the effect is big enough to change the decision. Set that size *before* looking at the result (e.g. "only matters if it explains at least 5 of the 11 points of drop").
+- **Killed:** the disproving evidence was found.
+- **Open:** the analysis hasn't been run, or the result is too small or mixed to call.
+
+Rules:
+- Timing alone ("it started when we changed X") is never enough to mark a hypothesis Supported. Neither is one anecdote, one customer quote, or a stakeholder's confidence.
+- If you haven't seen data, every hypothesis is **Open**. Say so; don't phrase an open hypothesis as a finding.
+
+**Each mode is done when:**
+- **Full solve:** the user confirmed the SMART question; the tree passed the MECE check; every priority branch has a hypothesis with a status (Supported, Killed or Open); the synthesis uses only Supported evidence (or says "not yet" and names what's missing); and the recommendation has an action, owner, date, decision gate and kill switch.
+- **Single step:** that step meets its own rule above (e.g. a tree is done when every leaf can be answered by one analysis and the MECE check is stated).
+- **Review:** the single most damaging failure is named, located in their material, and given a fix.
+
+**When to stop:**
+- Stop decomposing when each leaf maps to one analysis. More branches after that add length, not insight.
+- Stop at a gate when the decision, deadline or success criteria are missing. A short output that names the gap is a finished output; a full seven-step answer built on guesses is not.
+- Don't keep generating options, risks or considerations once the done conditions are met.
+
+**End every run with a done check:**
+
+```
+## Done check
+- [x/ ] SMART question confirmed by the user
+- [x/ ] Tree MECE-checked (result stated)
+- [x/ ] Every priority hypothesis has a status: Supported / Killed / Open
+- [x/ ] Synthesis uses only Supported evidence (or says "not yet")
+- [x/ ] Recommendation has owner, date, gate and kill switch
+Not done yet: [what's missing and who can supply it, or "nothing"]
+```
+
 ## Output format for a full solve
 
 Keep it tight; tables and trees over prose. Use these headers, skipping any that a gate stopped you before:
@@ -178,6 +213,7 @@ Keep it tight; tables and trees over prose. Use these headers, skipping any that
 ## 6. Synthesis — one sentence (or "not yet: missing X")
 ## 7. Recommendation — action/scope/timing/owner/gate + kill switch
 ## Open questions for you — the judgment calls only the user can make
+## Done check — checklist from "Definition of done"
 ```
 
 If the user's message is light on facts, stop after the Step 1 draft plus clarifying questions; a full 7-step output built on invented context is worse than useless because it looks rigorous.

@@ -61,6 +61,39 @@ Find the feedback loop: from action → result → learning. How long does one l
 
 Last, and only for what is (a) kept, (b) simplified, (c) stable, and (d) repeated often enough to pay back. Automation locks a process in and makes it invisible, so automating too early cements mistakes (Tesla's over-automated Model 3 line had to be partly ripped out). Name what should stay manual for now and why.
 
+## Definition of done
+
+A run can look rigorous and still be unfinished. These rules say when each step is finished, what counts as proof, and when to stop, so the user can judge the output instead of trusting how it looks.
+
+**Each step is done when:**
+- **Step 1:** every part of the thing is listed (no "etc.", no "other steps"), and each has an owner (or "none"), a stated reason, and a class. Don't add requirements the user didn't describe to make the table look complete.
+- **Step 2:** every `Assumed` item is in *Delete now* or *Test-delete*. Every Test-delete has a test, a time window, and a specific add-back signal (an event someone could observe, not "if it turns out to matter").
+- **Step 3:** each simplification applies to an item that survived Step 2, and you can say what it removes (a step, a handoff, an approval).
+- **Step 4:** there is a current loop time and a target loop time, both as numbers (estimates are fine if marked as estimates).
+- **Step 5:** each item to automate meets all four conditions (kept, simplified, stable, repeated), or it's in *Keep manual*.
+
+**What counts as proof that a requirement is needed:**
+- It's `Hard` (cite the law, contract or physical limit), **or**
+- During a test-deletion, its add-back signal actually happened.
+- A person saying "it's important" is not proof. Neither is "we've always done it" or "other companies do it". Those make it `Assumed`.
+
+**When to stop:**
+- Stop when every requirement has a class and every deletion has a test. Don't keep generating ideas, options or extra requirements after that: more items make the output look thorough but make it harder to act on.
+- If the user's description is too thin to finish Step 1, stop there. List the missing information and ask. Don't continue to Steps 2–5 on guesses.
+
+**End every run with a done check,** so the user can see at a glance what's finished and what isn't:
+
+```
+## Done check
+- [x/ ] Every part listed, owned (or marked "none") and classified
+- [x/ ] Every Assumed item deleted or test-deleted with a signal
+- [x/ ] Simplifications only on survivors
+- [x/ ] Cycle time: current and target as numbers
+- [x/ ] Automation limited to stable, repeated survivors
+- [x/ ] Kill switch defined
+Not done yet: [what's missing and who can supply it, or "nothing"]
+```
+
 ## Output format
 
 ```
@@ -89,6 +122,9 @@ Automate: … | Keep manual for now: … (why)
 2. …
 3. …
 Kill switch: [evidence that would show this isn't working]
+
+## Done check
+[checklist from "Definition of done"]
 ```
 
 Keep it tight. Steps 1–2 should carry most of the weight; steps 3–5 are often short. If steps 3–5 come out longer than 1–2, you've probably skipped the hard part.
